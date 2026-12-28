@@ -1,0 +1,17 @@
+{
+  "name": "serapeum",
+  "owner": { "name": "serapeum-org" },
+  "description": "Claude Code plugins for the serapeum-org packages",
+  "plugins": [
+    {
+      "name": "earthlens",
+      "description": "Download satellite, climate and other Earth data in plain words, through the earthlens package",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/serapeum-org/earthlens.git",
+        "path": "plugin",
+        "ref": "0.37.0"
+      }
+    }
+  ]
+}
