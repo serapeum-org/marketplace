@@ -1,6 +1,8 @@
 {
   "name": "serapeum",
-  "owner": { "name": "serapeum-org" },
+  "owner": {
+    "name": "serapeum-org"
+  },
   "description": "Claude Code plugins for the serapeum-org packages",
   "plugins": [
     {
@@ -10,7 +12,7 @@
         "source": "git-subdir",
         "url": "https://github.com/serapeum-org/earthlens.git",
         "path": "plugin",
-        "ref": "0.37.0"
+        "ref": "0.38.0"
       }
     }
   ]
